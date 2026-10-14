@@ -16,7 +16,6 @@ app = Flask(__name__)
 CORS(app) 
 
 # Inicialização do cliente API para o ambiente generativo
-# Chave removida para o GitHub não bloquear o push
 client = genai.Client(api_key="CHAVE AQUI")
 
 
